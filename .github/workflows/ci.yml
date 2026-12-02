@@ -44,7 +44,7 @@ jobs:
       # The newest version in the action's own list at the pinned commit, its
       # download checked against the checksum there; Dependabot raises it with
       # the action.
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-llvm-cov
       # Runs the tests (like cargo test) with coverage instrumentation.
@@ -119,7 +119,7 @@ jobs:
         with:
           persist-credentials: false
       # Versions and checksums from the action's list, as above.
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: cargo-audit,cargo-deny
       # Reads Cargo.lock.
@@ -150,7 +150,7 @@ jobs:
         with:
           persist-credentials: false
       # Version and checksum from the action's list, as in the job rust.
-      - uses: taiki-e/install-action@75a7c0f87bd666af3cdb75c5b9e9d03ab6044e6f # v2.90.6
+      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
         with:
           tool: zizmor
       # The token lets zizmor ask GitHub about the pinned actions (read only).
