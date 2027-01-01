@@ -9,7 +9,7 @@
     "showcase": "node showcase.mjs ../_site"
   },
   "devDependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.66.1"
   },
   "engines": {
     "node": ">=22"
